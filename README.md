@@ -1,4 +1,4 @@
-<h1 align="center">[Erik Amaral]</h1>
+<h1 align="center">Erik Amaral</h1>
 <h3 align="center">Desenvolvedor Full Stack</h3>
 
 <p align="center">
